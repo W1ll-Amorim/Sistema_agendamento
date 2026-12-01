@@ -1219,7 +1219,7 @@
                 const idUsuario = localStorage.getItem('id_usuario');
                 if (!token || !idUsuario) {
                     // Descomente em produção:
-                    // window.location.href = '/index';
+                    window.location.replace('/index');
                 }
             }
         });
@@ -2480,7 +2480,7 @@
             localStorage.removeItem('id_usuario');
             localStorage.removeItem('email');
             localStorage.removeItem('tipo');
-            window.location.href = '/index';
+            window.location.replace('/index');
         }
 
         function simularImportarExcel() { showToast('Simulação: Importando planilha Excel com produtos...'); }
